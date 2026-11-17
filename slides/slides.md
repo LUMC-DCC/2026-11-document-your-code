@@ -79,6 +79,22 @@ Leave the QR code up for a moment so people can scan it; it opens the newsletter
 -->
 
 ---
+layout: statement
+color: sky
+---
+
+# Quick poll: who's here?
+
+<div class="mt-6" style="font-size: 2.6rem; line-height: 1.2; color: var(--cc-ink)">menti.com · code <strong>TODO</strong></div>
+
+Anonymous, five quick questions.
+
+<!--
+~3 min. Poll 1: first Coding Café? how did you hear about it? which language? how often do you document? word cloud.
+Questions: handout/mentimeter-questions.md (outside the repo). Fill in the Mentimeter code on this slide.
+-->
+
+---
 layout: default
 ---
 
@@ -592,6 +608,22 @@ Keep this slide honest: only errors seen in the dry run. If it got nothing wrong
 -->
 
 ---
+layout: statement
+color: sky
+---
+
+# Quick poll: README and AI
+
+<div class="mt-6" style="font-size: 2.6rem; line-height: 1.2; color: var(--cc-ink)">menti.com · code <strong>TODO</strong></div>
+
+Two questions.
+
+<!--
+~2 min. Poll 2: how many of your projects have a README? have you used AI to write documentation?
+Questions: handout/mentimeter-questions.md (outside the repo). Fill in the Mentimeter code on this slide.
+-->
+
+---
 layout: section
 color: teal
 number: "03"
@@ -934,6 +966,145 @@ Walk the room. Ask neighbours to read each other's README: can they tell how to 
 
 ---
 layout: default
+class: plum
+---
+
+# Exercise: write the README of your project
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div>
+
+1. **What it does**, in two or three sentences
+2. **Requirements**: language, version, packages
+3. **Install and run**: exact commands
+4. **Input**: format and columns, never the data
+5. **Output**: what comes out, and where
+6. **Author, licence, how to cite**
+
+</div>
+
+<div class="cc-panel">
+<h3>Start here</h3>
+<p>Your answers to exercise 1 are your first draft. Template: handout Appendix A. Write <code>TODO</code> where you don't know yet.</p>
+</div>
+
+</div>
+
+<!--
+Handout exercise 8. Leave this up during the open floor if most people work on their README.
+-->
+
+---
+layout: default
+class: plum
+---
+
+# Exercise: docstrings for your main functions
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div>
+
+For the function others would call first:
+
+- **What** does it do? One line.
+- **What goes in?** Types, units, allowed values.
+- **What comes out?** Value and type.
+- **What can go wrong?** Errors, empty input.
+
+</div>
+
+<div class="cc-panel">
+<h3>Templates</h3>
+<p>Handout Appendix B: NumPy and Google style for Python, roxygen2 for R. Pick one style per project.</p>
+</div>
+
+</div>
+
+<!--
+Handout exercise 5. Most people forget the return value and the units of arguments.
+-->
+
+---
+layout: default
+class: plum
+---
+
+# Exercise: clean up your comments
+
+<div class="cc-points" style="--n:2">
+
+<div class="cc-point"><span class="n">①</span><h3>Repeats the code?</h3><p class="lead">Delete it, or rename the code so it explains itself.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>A hidden decision?</h3><p class="lead">Add a short comment that says why.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>Code kept “just in case”?</h3><p class="lead">Delete it. Git keeps the old version.</p></div>
+<div class="cc-point"><span class="n">④</span><h3>An unclear name?</h3><p class="lead">Rename one: <code>read_speed</code>, not <code>s</code>.</p></div>
+
+</div>
+
+<!--
+Handout exercises 3 and 4.
+-->
+
+---
+layout: default
+class: plum
+---
+
+# Exercise: let an AI draft, then check
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div class="cc-panel">
+<h3>Prompt</h3>
+<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">Add NumPy-style docstrings to every function in &lt;file&gt;. Only describe behaviour you can see in the code; don't change the code.</p>
+</div>
+
+<div>
+<div class="cc-label">Then check every line</div>
+
+- types and units match the code
+- edge cases are real
+- no errors the code never raises
+- no arguments that don't exist
+
+</div>
+
+</div>
+
+<div class="cc-foot">
+Code only: no data, keys or confidential code in AI tools. Follow LUMC's rules for AI tools.
+</div>
+
+<!--
+Handout exercises 6 and 9. The README prompt is in the handout too.
+-->
+
+---
+layout: default
+class: plum
+---
+
+# Exercise: swap and test
+
+<div class="cc-points" style="--n:3">
+
+<div class="cc-point"><span class="n">①</span><h3>Swap</h3><p class="lead">Give your README to your neighbour.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>Run</h3><p class="lead">They try to run your code from the README alone. No questions allowed.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>Fix</h3><p class="lead">You take notes on where they got stuck, then fix the README.</p></div>
+
+</div>
+
+<div class="cc-foot">
+No partner? Review the README of a tool you use: what helped, what was missing?
+</div>
+
+<!--
+Handout exercise 10, last 10 minutes of the open floor. After CodeRefinery exercises README-2 and README-3.
+-->
+
+---
+layout: default
 ---
 
 # There is no one right way: it is a balance
@@ -951,6 +1122,190 @@ layout: default
 
 <!--
 Summary. The last point is ours; the rest follows the CodeRefinery summary and key points.
+-->
+
+---
+layout: statement
+color: sky
+---
+
+# Quick poll: how did it go?
+
+<div class="mt-6" style="font-size: 2.6rem; line-height: 1.2; color: var(--cc-ink)">menti.com · code <strong>TODO</strong></div>
+
+Four questions, then we're done.
+
+<!--
+~3 min. Poll 3: confidence now (1–5), what you did today, Teams community, topics for next time. Export results for the NWO report.
+Questions: handout/mentimeter-questions.md (outside the repo). Fill in the Mentimeter code on this slide.
+-->
+
+---
+layout: section
+color: blue
+number: "06"
+---
+
+# Going further with AI
+
+Optional: for when there's time, or to read later.
+
+---
+layout: figure
+image: img/rht/rht-docs.png
+source: "Resilient Hydro Twin documentation · 145.38.184.85/docs"
+---
+
+# A real example: the RHT documentation
+
+Documentation for a flood digital twin, developed with AI assistance: plain Markdown next to the code, built into a site with MyST.
+
+<!--
+Your own example. Tell the room what the AI did and what you did: drafting, structure, checking.
+Point out it also documents its API endpoints (/api/scenarios/<s>/flooded-buildings, the SPARQL endpoint).
+Link: http://145.38.184.85/docs/
+-->
+
+---
+layout: default
+---
+
+# Three levels of checking documentation
+
+<div class="cc-points" style="--n:3">
+
+<div class="cc-point"><span class="n">①</span><h3>The computer compares</h3><p>Docstrings against the signature: <code>pydoclint</code> or Ruff, numpydoc validation; <code>R CMD check</code> in R.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>Run the documentation</h3><p>Docstring examples as tests (<code>doctest</code>, R <code>@examples</code>); README code blocks run in CI.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>The newcomer test</h3><p>A clean environment, a colleague, or an AI agent following the README literally.</p></div>
+
+</div>
+
+<!--
+Level 1 catches the most common AI mistake: an argument that is described but doesn't exist, or the reverse.
+Level 2 links to the February session on tests: pytest --doctest-modules, pytest-codeblocks or mktestdocs for README blocks.
+-->
+
+---
+layout: default
+---
+
+# AI as reviewer, not author
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div class="cc-panel">
+<h3>Prompt</h3>
+<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">List every claim this docstring makes. For each one, quote the line of code that supports it, or say “not supported”.</p>
+</div>
+
+<div>
+
+- Use a **fresh session**, ideally another model: not the one that wrote it.
+- Turn each claim into a **small test**. If it fails, the docs or the code is wrong.
+
+</div>
+
+</div>
+
+<!--
+Tracing claims to code catches made-up behaviour much better than asking "is this correct?".
+-->
+
+---
+layout: default
+---
+
+# An AI agent as the newcomer
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div class="cc-panel">
+<h3>Prompt</h3>
+<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">Follow this README literally in a fresh sandbox. Report every step where you had to guess.</p>
+</div>
+
+<div class="text-lg">
+
+An agent doesn't know what you know, so it notices the steps you left out.
+
+</div>
+
+</div>
+
+<!--
+Coding agents can run commands in a sandbox or container. Same idea as the swap-and-test exercise, automated.
+-->
+
+---
+layout: default
+---
+
+# Let the AI interview you
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div class="cc-panel">
+<h3>Prompt</h3>
+<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">Ask me the questions you need answered to write a README for this project, one at a time.</p>
+</div>
+
+<div class="text-lg">
+
+You supply what only you know: the data format, units, the paper, and why you made each choice.
+
+</div>
+
+</div>
+
+<!--
+Of all the ways to use AI for documentation, this one gives the most accurate result, and it keeps the researcher thinking.
+-->
+
+---
+layout: default
+---
+
+# Where AI helps, and where it misleads
+
+<div class="cc-points" style="--n:2">
+
+<div class="cc-point">
+<h3>Helps</h3>
+<p class="lead">Explaining inherited code · getting past the blank page · finding gaps · plain language · examples and tiny test data</p>
+</div>
+
+<div class="cc-point">
+<h3>Misleads</h3>
+<p class="lead">Made-up arguments, flags and versions · guessing <em>why</em> · documenting every line · privacy · skills fading</p>
+</div>
+
+</div>
+
+<div class="cc-foot">
+An AI can draft documentation. You are responsible for checking it. Follow LUMC's rules for AI tools.
+</div>
+
+<!--
+The "why" must come from the researcher. Over-documenting brings back the "what" comments we delete in exercise 3.
+-->
+
+---
+layout: default
+---
+
+# And APIs?
+
+<div class="cc-points" style="--n:3">
+
+<div class="cc-point"><span class="n">①</span><h3>Your code is an API</h3><p>Docstrings and type hints are its reference. Sphinx, MkDocs or pkgdown build a site from them.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>Calling a web API</h3><p>Document which API and version, how to get a key, limits, and the response format. Never the key itself.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>AI through an API</h3><p>Review changed docstrings automatically in CI. Only with providers LUMC allows.</p></div>
+
+</div>
+
+<!--
+The RHT docs are an example of ①: they list the API endpoints the platform offers.
+For ②: keep keys in environment variables or a config file outside Git; save one example response so others can test without credentials.
 -->
 
 ---

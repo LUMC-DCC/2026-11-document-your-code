@@ -12,3 +12,6 @@ components.d.ts
 .RData
 .Ruserdata
 .Rproj.user
+
+# IDE settings
+.idea/
