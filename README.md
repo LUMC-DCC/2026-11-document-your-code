@@ -34,6 +34,25 @@ Slides adapted from it are marked on the slide. CodeRefinery does not endorse th
 The visual style is inspired by [Casual yet professional](https://www.figma.com/community/file/1387156853970267522)
 by Noah Levin (Figma Community, CC BY 4.0).
 
+## Licence
+
+- Slides and text: [CC BY 4.0](LICENSE)
+- Code (`demo/`, `slides/layouts/`, `slides/style.css`, `.github/`): [Apache-2.0](LICENSE-CODE)
+
+Third-party material (screenshots, logos, images and the adapted CodeRefinery content) keeps its own
+licence and attribution, as noted on the slide where it appears.
+
+## How to cite
+
+See [CITATION.cff](CITATION.cff), or use "Cite this repository" on GitHub.
+
+## Funding
+
+This publication is part of the project ‘LUMC-DCC: Expanding capacity for Research Software Training and
+Community building to improve the interoperability of research data’ with file number 500.030.2403 of the
+research programme ‘Versterken lokale en thematische DCC’s’ which is (partly) financed by the Dutch Research
+Council (NWO) under the grant https://doi.org/10.61686/KEASL30181.
+
 ## Run it
 
 ```bash

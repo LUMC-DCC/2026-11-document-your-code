@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you reuse these materials, please cite them as below."
+title: "Coding Café: Document your code so others can use it"
+abstract: >-
+  Slides and demo code for the LUMC Coding Café of 17 November 2026 on
+  documenting research code (README, docstrings and comments) so that a
+  colleague, or you a year from now, can understand and run it. Built on the
+  CodeRefinery lesson "How to document your research software" (CC BY 4.0),
+  with the Coding Café's own AI-drafting demos.
+type: software
+authors:
+  - family-names: Balaban
+    given-names: Özgün
+    affiliation: Leiden University Medical Center
+    orcid: "https://orcid.org/0000-0002-7270-2058"
+version: 1.0.0
+date-released: 2026-11-17
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: "https://github.com/LUMC-DCC/2026-11-document-your-code"
+keywords:
+  - research software
+  - documentation
+  - training
+  - FAIR4RS
+  - LUMC-DCC
+references:
+  - type: generic
+    title: "How to document your research software"
+    authors:
+      - name: CodeRefinery
+    doi: 10.5281/zenodo.8280234
+    url: "https://coderefinery.github.io/documentation/"
+    license: CC-BY-4.0
