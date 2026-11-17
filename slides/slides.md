@@ -41,6 +41,47 @@ Welcome people as they walk in. Laptops out, a folder of their own code ready. C
 layout: default
 ---
 
+# New here? This is the Coding Café
+
+<div class="grid grid-cols-[4fr_5fr] gap-10 mt-4 items-start">
+
+<div>
+
+<div class="text-lg leading-relaxed">
+
+The monthly meetup for everyone at LUMC who writes code for research: a short talk, then time to discuss questions and solve problems together.
+
+</div>
+
+<p class="mt-4" style="color: var(--cc-muted)">By and for the LUMC research community. Suggest a topic, or lead a session yourself.</p>
+
+<div class="flex items-center gap-5 mt-6">
+<img src="/img/cafe/newsletter-qr.svg" alt="QR code: sign up for the newsletter" style="width: 9.5rem; height: 9.5rem" />
+<div>
+<h3 style="font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 1.4rem; color: var(--cc-blue); margin: 0 0 0.3rem">Join the newsletter</h3>
+<p class="text-sm m-0" style="color: var(--cc-muted)">Scan to hear about the next sessions and trainings.</p>
+</div>
+</div>
+
+</div>
+
+<div>
+<img src="/img/cafe/website-cafe.png" alt="The Coding Café page on the LUMC Research Software Training website" style="border-radius: 8px; box-shadow: 0 1px 4px rgba(22,32,46,0.15)" />
+<p class="text-sm mt-3" style="color: var(--cc-muted)"><a href="https://lumc-dcc.github.io/research_software_training/cafe">lumc-dcc.github.io/research_software_training</a> · sessions, slides, training calendar</p>
+</div>
+
+</div>
+
+<!--
+~1 min, for newcomers. Ask: who is here for the first time? Welcome them.
+The website has the agenda, slides from earlier sessions, the training catalogue and calendar.
+Leave the QR code up for a moment so people can scan it; it opens the newsletter sign-up form.
+-->
+
+---
+layout: default
+---
+
 # Today your code gets documented
 
 <div class="cc-points" style="--n:3">
