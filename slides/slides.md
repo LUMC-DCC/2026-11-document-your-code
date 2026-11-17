@@ -139,7 +139,8 @@ layout: agenda
 2. In the code: names, comments, docstrings <em>15–35</em>
 3. The README <em>35–55</em>
 4. Keep it with the code <em>55–60</em>
-5. Your own code <em>60–80</em>
+5. Going further with AI <em>optional</em>
+6. Your own code <em>60–80</em>
 
 <!--
 ~30 s. The running order. Sections 2 and 3 each end with an AI assistant drafting, and the room checking.
@@ -919,9 +920,241 @@ TODO: LUMC rule on licences / publishing code (from Anna). Don't tell the room t
 -->
 
 ---
+layout: default
+---
+
+# There is no one right way: it is a balance
+
+<div class="cc-points" style="--n:2">
+
+<div class="cc-point"><span class="n">①</span><p class="lead">For smaller projects, a README can be absolutely enough.</p></div>
+<div class="cc-point"><span class="n">②</span><p class="lead">Comments say why. Docstrings say what goes in and out.</p></div>
+<div class="cc-point"><span class="n">③</span><p class="lead">Make documentation part of reviewing code.</p></div>
+<div class="cc-point"><span class="n">④</span><p class="lead">An AI can draft it. You are responsible for checking it.</p></div>
+
+</div>
+
+<Credit src="coderefinery" />
+
+<!--
+Summary. The last point is ours; the rest follows the CodeRefinery summary and key points.
+-->
+
+---
+layout: default
+---
+
+# To keep going
+
+<div class="mt-3">
+
+| Resource | For |
+|---|---|
+| **CodeRefinery** · [coderefinery.github.io/documentation](https://coderefinery.github.io/documentation/) | the lesson this session is built on |
+| **eScience Center** · [Good practices lesson](https://carpentries-incubator.github.io/good-practices-lesson/) | the same topics, with MkDocs |
+| **Better Research Software** · [Carpentries Incubator](https://carpentries-incubator.github.io/better-research-software/) | readability and documentation |
+| [PEP 257](https://peps.python.org/pep-0257/) · [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) · [roxygen2](https://roxygen2.r-lib.org/) | docstring conventions |
+| [diataxis.fr](https://diataxis.fr/) · [makeareadme.com](https://www.makeareadme.com/) | kinds of documentation, README guide |
+| TODO: LUMC guidance on publishing code | the rules here |
+
+</div>
+
+<!--
+Sources and further reading.
+CodeRefinery: CC BY 4.0, cite doi.org/10.5281/zenodo.8280234. This deck adapts and rearranges their lesson; CodeRefinery does not endorse it.
+The eScience Center lesson is itself based on CodeRefinery's materials.
+Visual style inspired by "Casual yet professional" by Noah Levin (Figma Community, CC BY 4.0).
+-->
+
+---
+layout: cover
+---
+
+# Your code can be understood and run
+
+README.md · docstrings · “why” comments
+
+<div class="meta">
+<strong>Next:</strong> show and tell, December · TODO date<br/>
+The Coding Café is part of the LUMC-DCC project on research software training, funded by NWO (500.030.2403).
+</div>
+
+<!--
+End of the talk. Next: the optional AI section if there's time, then the open floor on their own code. Poll 3 closes the session.
+-->
+
+---
+layout: section
+color: blue
+number: "05"
+---
+
+# Going further with AI
+
+Optional: for when there's time, or to read later.
+
+---
+layout: figure
+image: img/rht/rht-docs.png
+source: "Resilient Hydro Twin documentation · 145.38.184.85/docs"
+---
+
+# A real example: the RHT documentation
+
+Documentation for a flood digital twin, developed with AI assistance: plain Markdown next to the code, built into a site with MyST.
+
+<!--
+Your own example. Tell the room what the AI did and what you did: drafting, structure, checking.
+Point out it also documents its API endpoints (/api/scenarios/<s>/flooded-buildings, the SPARQL endpoint).
+Link: http://145.38.184.85/docs/
+-->
+
+---
+layout: default
+---
+
+# Three levels of checking documentation
+
+<div class="cc-points" style="--n:3">
+
+<div class="cc-point"><span class="n">①</span><h3>The computer compares</h3><p>Docstrings against the signature: <code>pydoclint</code> or Ruff, numpydoc validation; <code>R CMD check</code> in R.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>Run the documentation</h3><p>Docstring examples as tests (<code>doctest</code>, R <code>@examples</code>); README code blocks run in CI.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>The newcomer test</h3><p>A clean environment, a colleague, or an AI agent following the README literally.</p></div>
+
+</div>
+
+<!--
+Level 1 catches the most common AI mistake: an argument that is described but doesn't exist, or the reverse.
+Level 2 links to the February session on tests: pytest --doctest-modules, pytest-codeblocks or mktestdocs for README blocks.
+-->
+
+---
+layout: default
+---
+
+# AI as reviewer, not author
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div class="cc-panel">
+<h3>Prompt</h3>
+<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">List every claim this docstring makes. For each one, quote the line of code that supports it, or say “not supported”.</p>
+</div>
+
+<div>
+
+- Use a **fresh session**, ideally another model: not the one that wrote it.
+- Turn each claim into a **small test**. If it fails, the docs or the code is wrong.
+
+</div>
+
+</div>
+
+<!--
+Tracing claims to code catches made-up behaviour much better than asking "is this correct?".
+-->
+
+---
+layout: default
+---
+
+# An AI agent as the newcomer
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div class="cc-panel">
+<h3>Prompt</h3>
+<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">Follow this README literally in a fresh sandbox. Report every step where you had to guess.</p>
+</div>
+
+<div class="text-lg">
+
+An agent doesn't know what you know, so it notices the steps you left out.
+
+</div>
+
+</div>
+
+<!--
+Coding agents can run commands in a sandbox or container. Same idea as the swap-and-test exercise, automated.
+-->
+
+---
+layout: default
+---
+
+# Let the AI interview you
+
+<div class="grid grid-cols-2 gap-10 mt-4 items-start">
+
+<div class="cc-panel">
+<h3>Prompt</h3>
+<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">Ask me the questions you need answered to write a README for this project, one at a time.</p>
+</div>
+
+<div class="text-lg">
+
+You supply what only you know: the data format, units, the paper, and why you made each choice.
+
+</div>
+
+</div>
+
+<!--
+Of all the ways to use AI for documentation, this one gives the most accurate result, and it keeps the researcher thinking.
+-->
+
+---
+layout: default
+---
+
+# Where AI helps, and where it misleads
+
+<div class="cc-points" style="--n:2">
+
+<div class="cc-point">
+<h3>Helps</h3>
+<p class="lead">Explaining inherited code · getting past the blank page · finding gaps · plain language · examples and tiny test data</p>
+</div>
+
+<div class="cc-point">
+<h3>Misleads</h3>
+<p class="lead">Made-up arguments, flags and versions · guessing <em>why</em> · documenting every line · privacy · skills fading</p>
+</div>
+
+</div>
+
+<div class="cc-foot">
+An AI can draft documentation. You are responsible for checking it. Follow LUMC's rules for AI tools.
+</div>
+
+<!--
+The "why" must come from the researcher. Over-documenting brings back the "what" comments we delete in exercise 3.
+-->
+
+---
+layout: default
+---
+
+# And APIs?
+
+<div class="cc-points" style="--n:3">
+
+<div class="cc-point"><span class="n">①</span><h3>Your code is an API</h3><p>Docstrings and type hints are its reference. Sphinx, MkDocs or pkgdown build a site from them.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>Calling a web API</h3><p>Document which API and version, how to get a key, limits, and the response format. Never the key itself.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>AI through an API</h3><p>Review changed docstrings automatically in CI. Only with providers LUMC allows.</p></div>
+
+</div>
+
+<!--
+The RHT docs are an example of ①: they list the API endpoints the platform offers.
+For ②: keep keys in environment variables or a config file outside Git; save one example response so others can test without credentials.
+-->
+
+---
 layout: section
 color: plum
-number: "05"
+number: "06"
 ---
 
 # Your own code
@@ -1104,27 +1337,6 @@ Handout exercise 10, last 10 minutes of the open floor. After CodeRefinery exerc
 -->
 
 ---
-layout: default
----
-
-# There is no one right way: it is a balance
-
-<div class="cc-points" style="--n:2">
-
-<div class="cc-point"><span class="n">①</span><p class="lead">For smaller projects, a README can be absolutely enough.</p></div>
-<div class="cc-point"><span class="n">②</span><p class="lead">Comments say why. Docstrings say what goes in and out.</p></div>
-<div class="cc-point"><span class="n">③</span><p class="lead">Make documentation part of reviewing code.</p></div>
-<div class="cc-point"><span class="n">④</span><p class="lead">An AI can draft it. You are responsible for checking it.</p></div>
-
-</div>
-
-<Credit src="coderefinery" />
-
-<!--
-Summary. The last point is ours; the rest follows the CodeRefinery summary and key points.
--->
-
----
 layout: statement
 color: sky
 ---
@@ -1138,215 +1350,4 @@ Four questions, then we're done.
 <!--
 ~3 min. Poll 3: confidence now (1–5), what you did today, Teams community, topics for next time. Export results for the NWO report.
 Questions: handout/mentimeter-questions.md (outside the repo). Fill in the Mentimeter code on this slide.
--->
-
----
-layout: section
-color: blue
-number: "06"
----
-
-# Going further with AI
-
-Optional: for when there's time, or to read later.
-
----
-layout: figure
-image: img/rht/rht-docs.png
-source: "Resilient Hydro Twin documentation · 145.38.184.85/docs"
----
-
-# A real example: the RHT documentation
-
-Documentation for a flood digital twin, developed with AI assistance: plain Markdown next to the code, built into a site with MyST.
-
-<!--
-Your own example. Tell the room what the AI did and what you did: drafting, structure, checking.
-Point out it also documents its API endpoints (/api/scenarios/<s>/flooded-buildings, the SPARQL endpoint).
-Link: http://145.38.184.85/docs/
--->
-
----
-layout: default
----
-
-# Three levels of checking documentation
-
-<div class="cc-points" style="--n:3">
-
-<div class="cc-point"><span class="n">①</span><h3>The computer compares</h3><p>Docstrings against the signature: <code>pydoclint</code> or Ruff, numpydoc validation; <code>R CMD check</code> in R.</p></div>
-<div class="cc-point"><span class="n">②</span><h3>Run the documentation</h3><p>Docstring examples as tests (<code>doctest</code>, R <code>@examples</code>); README code blocks run in CI.</p></div>
-<div class="cc-point"><span class="n">③</span><h3>The newcomer test</h3><p>A clean environment, a colleague, or an AI agent following the README literally.</p></div>
-
-</div>
-
-<!--
-Level 1 catches the most common AI mistake: an argument that is described but doesn't exist, or the reverse.
-Level 2 links to the February session on tests: pytest --doctest-modules, pytest-codeblocks or mktestdocs for README blocks.
--->
-
----
-layout: default
----
-
-# AI as reviewer, not author
-
-<div class="grid grid-cols-2 gap-10 mt-4 items-start">
-
-<div class="cc-panel">
-<h3>Prompt</h3>
-<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">List every claim this docstring makes. For each one, quote the line of code that supports it, or say “not supported”.</p>
-</div>
-
-<div>
-
-- Use a **fresh session**, ideally another model: not the one that wrote it.
-- Turn each claim into a **small test**. If it fails, the docs or the code is wrong.
-
-</div>
-
-</div>
-
-<!--
-Tracing claims to code catches made-up behaviour much better than asking "is this correct?".
--->
-
----
-layout: default
----
-
-# An AI agent as the newcomer
-
-<div class="grid grid-cols-2 gap-10 mt-4 items-start">
-
-<div class="cc-panel">
-<h3>Prompt</h3>
-<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">Follow this README literally in a fresh sandbox. Report every step where you had to guess.</p>
-</div>
-
-<div class="text-lg">
-
-An agent doesn't know what you know, so it notices the steps you left out.
-
-</div>
-
-</div>
-
-<!--
-Coding agents can run commands in a sandbox or container. Same idea as the swap-and-test exercise, automated.
--->
-
----
-layout: default
----
-
-# Let the AI interview you
-
-<div class="grid grid-cols-2 gap-10 mt-4 items-start">
-
-<div class="cc-panel">
-<h3>Prompt</h3>
-<p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem">Ask me the questions you need answered to write a README for this project, one at a time.</p>
-</div>
-
-<div class="text-lg">
-
-You supply what only you know: the data format, units, the paper, and why you made each choice.
-
-</div>
-
-</div>
-
-<!--
-Of all the ways to use AI for documentation, this one gives the most accurate result, and it keeps the researcher thinking.
--->
-
----
-layout: default
----
-
-# Where AI helps, and where it misleads
-
-<div class="cc-points" style="--n:2">
-
-<div class="cc-point">
-<h3>Helps</h3>
-<p class="lead">Explaining inherited code · getting past the blank page · finding gaps · plain language · examples and tiny test data</p>
-</div>
-
-<div class="cc-point">
-<h3>Misleads</h3>
-<p class="lead">Made-up arguments, flags and versions · guessing <em>why</em> · documenting every line · privacy · skills fading</p>
-</div>
-
-</div>
-
-<div class="cc-foot">
-An AI can draft documentation. You are responsible for checking it. Follow LUMC's rules for AI tools.
-</div>
-
-<!--
-The "why" must come from the researcher. Over-documenting brings back the "what" comments we delete in exercise 3.
--->
-
----
-layout: default
----
-
-# And APIs?
-
-<div class="cc-points" style="--n:3">
-
-<div class="cc-point"><span class="n">①</span><h3>Your code is an API</h3><p>Docstrings and type hints are its reference. Sphinx, MkDocs or pkgdown build a site from them.</p></div>
-<div class="cc-point"><span class="n">②</span><h3>Calling a web API</h3><p>Document which API and version, how to get a key, limits, and the response format. Never the key itself.</p></div>
-<div class="cc-point"><span class="n">③</span><h3>AI through an API</h3><p>Review changed docstrings automatically in CI. Only with providers LUMC allows.</p></div>
-
-</div>
-
-<!--
-The RHT docs are an example of ①: they list the API endpoints the platform offers.
-For ②: keep keys in environment variables or a config file outside Git; save one example response so others can test without credentials.
--->
-
----
-layout: default
----
-
-# To keep going
-
-<div class="mt-3">
-
-| Resource | For |
-|---|---|
-| **CodeRefinery** · [coderefinery.github.io/documentation](https://coderefinery.github.io/documentation/) | the lesson this session is built on |
-| **eScience Center** · [Good practices lesson](https://carpentries-incubator.github.io/good-practices-lesson/) | the same topics, with MkDocs |
-| **Better Research Software** · [Carpentries Incubator](https://carpentries-incubator.github.io/better-research-software/) | readability and documentation |
-| [PEP 257](https://peps.python.org/pep-0257/) · [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) · [roxygen2](https://roxygen2.r-lib.org/) | docstring conventions |
-| [diataxis.fr](https://diataxis.fr/) · [makeareadme.com](https://www.makeareadme.com/) | kinds of documentation, README guide |
-| TODO: LUMC guidance on publishing code | the rules here |
-
-</div>
-
-<!--
-Sources and further reading.
-CodeRefinery: CC BY 4.0, cite doi.org/10.5281/zenodo.8280234. This deck adapts and rearranges their lesson; CodeRefinery does not endorse it.
-The eScience Center lesson is itself based on CodeRefinery's materials.
-Visual style inspired by "Casual yet professional" by Noah Levin (Figma Community, CC BY 4.0).
--->
-
----
-layout: cover
----
-
-# Your code can be understood and run
-
-README.md · docstrings · “why” comments
-
-<div class="meta">
-<strong>Next:</strong> show and tell, December · TODO date<br/>
-The Coding Café is part of the LUMC-DCC project on research software training, funded by NWO (500.030.2403).
-</div>
-
-<!--
-Today's open step. Leave this up while people pack. Ask who wrote a README today; note numbers for the NWO report.
 -->
