@@ -85,13 +85,18 @@ color: sky
 
 # Quick poll: who's here?
 
-<div class="mt-6" style="font-size: 2.6rem; line-height: 1.2; color: var(--cc-ink)">menti.com · code <strong>TODO</strong></div>
-
-Anonymous, five quick questions.
+<div class="flex items-center gap-14 mt-2">
+<div>
+<div style="font-size: 2rem; line-height: 1.2; color: var(--cc-muted)">menti.com</div>
+<div style="font-size: 3.6rem; line-height: 1.1; font-weight: 600; color: var(--cc-ink); letter-spacing: 0.02em">7718 8187</div>
+<p class="mt-4">Anonymous, five quick questions.</p>
+</div>
+<img src="/img/menti-qr.png" alt="QR code for the Mentimeter poll, code 7718 8187" style="width: 14rem; height: 14rem; border-radius: 8px" />
+</div>
 
 <!--
 ~3 min. Poll 1: first Coding Café? how did you hear about it? which language? how often do you document? word cloud.
-Questions: handout/mentimeter-questions.md (outside the repo). Fill in the Mentimeter code on this slide.
+Questions: handout/mentimeter-questions.md (outside the repo). Mentimeter code 7718 8187.
 -->
 
 ---
@@ -615,13 +620,18 @@ color: sky
 
 # Quick poll: README and AI
 
-<div class="mt-6" style="font-size: 2.6rem; line-height: 1.2; color: var(--cc-ink)">menti.com · code <strong>TODO</strong></div>
-
-Two questions.
+<div class="flex items-center gap-14 mt-2">
+<div>
+<div style="font-size: 2rem; line-height: 1.2; color: var(--cc-muted)">menti.com</div>
+<div style="font-size: 3.6rem; line-height: 1.1; font-weight: 600; color: var(--cc-ink); letter-spacing: 0.02em">7718 8187</div>
+<p class="mt-4">Two questions.</p>
+</div>
+<img src="/img/menti-qr.png" alt="QR code for the Mentimeter poll, code 7718 8187" style="width: 14rem; height: 14rem; border-radius: 8px" />
+</div>
 
 <!--
 ~2 min. Poll 2: how many of your projects have a README? have you used AI to write documentation?
-Questions: handout/mentimeter-questions.md (outside the repo). Fill in the Mentimeter code on this slide.
+Questions: handout/mentimeter-questions.md (outside the repo). Mentimeter code 7718 8187.
 -->
 
 ---
@@ -1343,11 +1353,16 @@ color: sky
 
 # Quick poll: how did it go?
 
-<div class="mt-6" style="font-size: 2.6rem; line-height: 1.2; color: var(--cc-ink)">menti.com · code <strong>TODO</strong></div>
-
-Four questions, then we're done.
+<div class="flex items-center gap-14 mt-2">
+<div>
+<div style="font-size: 2rem; line-height: 1.2; color: var(--cc-muted)">menti.com</div>
+<div style="font-size: 3.6rem; line-height: 1.1; font-weight: 600; color: var(--cc-ink); letter-spacing: 0.02em">7718 8187</div>
+<p class="mt-4">Four questions, then we're done.</p>
+</div>
+<img src="/img/menti-qr.png" alt="QR code for the Mentimeter poll, code 7718 8187" style="width: 14rem; height: 14rem; border-radius: 8px" />
+</div>
 
 <!--
 ~3 min. Poll 3: confidence now (1–5), what you did today, Teams community, topics for next time. Export results for the NWO report.
-Questions: handout/mentimeter-questions.md (outside the repo). Fill in the Mentimeter code on this slide.
+Questions: handout/mentimeter-questions.md (outside the repo). Mentimeter code 7718 8187.
 -->
