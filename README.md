@@ -31,6 +31,9 @@ The deck is built on the CodeRefinery lesson
 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), doi:10.5281/zenodo.8280234).
 Slides adapted from it are marked on the slide. CodeRefinery does not endorse this deck.
 
+The visual style is inspired by [Casual yet professional](https://www.figma.com/community/file/1387156853970267522)
+by Noah Levin (Figma Community, CC BY 4.0).
+
 ## Run it
 
 ```bash

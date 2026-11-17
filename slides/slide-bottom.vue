@@ -1,5 +1,5 @@
 <template>
-  <footer class="slidev-footer">
+  <footer v-if="!['cover', 'section', 'statement'].includes($frontmatter?.layout)" class="slidev-footer">
     <!-- Left: logos -->
     <div class="footer-logos">
       <img src="/img/lumc-logo-blauw-engels.png" alt="LUMC" class="footer-logo" />
@@ -30,7 +30,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 0 24px;
-  background: white;
+  background: var(--cc-paper);
   border-top: 2px solid #003c7d;
   z-index: 20;
 }

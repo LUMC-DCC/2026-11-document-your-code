@@ -1,39 +1,34 @@
 ---
-theme: seriph
-title: Coding Café — Document your code so others can use it (CodeRefinery version)
+theme: default
+title: Coding Café — Document your code so others can use it
 info: |
-  ## Coding Café — November 2026, CodeRefinery-based version
+  ## Coding Café — November 2026
   Documenting research code so a colleague (or you, a year from now) can understand and run it.
   Built on the CodeRefinery lesson "How to document your research software" (CC BY 4.0),
   with the Coding Café's own AI-drafting demos.
-layout: center
-class: text-center
+layout: cover
 transition: slide-left
 duration: 90min
 mdc: true
+colorSchema: light
 fonts:
-  sans: 'Inter'
-  serif: 'EB Garamond'
-  mono: 'JetBrains Mono'
+  sans: 'IBM Plex Sans'
+  serif: 'DM Serif Display'
+  mono: 'IBM Plex Mono'
 ---
 
-<div class="absolute inset-0 -z-10" style="background:#FFFDF9"></div>
+# Document your code so others can use it
 
-<div class="h-full flex flex-col justify-center items-center" style="color:#1a1a1a">
-
-<div class="text-xs tracking-[0.3em] opacity-60 mb-3">CODING CAFÉ · 17 NOVEMBER 2026 · J-01-128</div>
-
-<h1 class="!text-6xl font-serif font-bold mb-4" style="color:#003C7D">Document your code so others can use it</h1>
-
-<div class="text-2xl font-serif italic opacity-80">
 README, docstrings and comments: what goes where
+
+<div class="meta">
+<strong>Coding Café</strong> · Tuesday 17 November 2026 · 13:00–14:30 · J-01-128<br/>
+LUMC Research Software Training · built on CodeRefinery’s lesson “How to document your research software” (CC BY 4.0)
 </div>
 
-<div class="mt-10 text-xs opacity-60">
-Built on the CodeRefinery lesson “How to document your research software” · CC BY 4.0
-</div>
+::bottom::
 
-</div>
+The Coding Café is part of the LUMC-DCC project on research software training, funded by NWO (500.030.2403).
 
 <!--
 This deck is built on the CodeRefinery lesson "How to document your research software" (CC BY 4.0).
@@ -46,33 +41,26 @@ Welcome people as they walk in. Laptops out, a folder of their own code ready. C
 layout: default
 ---
 
-<div class="h-full flex flex-col justify-center">
-
-<div class="text-xs tracking-widest text-indigo-500 mb-2">OPEN RESEARCH SOFTWARE TRAINING · STEP 1 OF 7</div>
-
 # Today your code gets documented
 
-<div class="grid grid-cols-3 gap-8 mt-10">
+<div class="cc-points" style="--n:3">
 
-<div>
-<div class="font-semibold text-lg mb-1">In the code</div>
-<div class="text-sm opacity-70 leading-relaxed">Names, comments and docstrings.</div>
+<div class="cc-point">
+<span class="n">①</span>
+<h3>In the code</h3>
+<p>Names, comments and docstrings.</p>
 </div>
 
-<div>
-<div class="font-semibold text-lg mb-1">Next to the code</div>
-<div class="text-sm opacity-70 leading-relaxed">A README: what it does, how to install and run it, what goes in and comes out.</div>
+<div class="cc-point">
+<span class="n">②</span>
+<h3>Next to the code</h3>
+<p>A README: what it does, how to install and run it, what goes in and comes out.</p>
 </div>
 
-<div>
-<div class="font-semibold text-lg mb-1">With an AI assistant</div>
-<div class="text-sm opacity-70 leading-relaxed">It drafts. We check every line.</div>
-</div>
-
-</div>
-
-<div class="mt-14 text-sm opacity-70 border-l-4 border-amber-400 pl-4 py-1">
-The Coding Café is part of the LUMC-DCC project on research software training, funded by NWO (500.030.2403).
+<div class="cc-point">
+<span class="n">③</span>
+<h3>With an AI assistant</h3>
+<p>It drafts. We check every line.</p>
 </div>
 
 </div>
@@ -83,51 +71,75 @@ TODO: today introduces docstrings, so align the January session ("The code you i
 -->
 
 ---
-layout: default
+layout: agenda
 ---
 
-<div class="text-xs tracking-widest text-fuchsia-500 mb-2">HOOK · 5 MIN</div>
+# Today
 
-# `analysis_final_v3`
+::right::
 
-<div class="mt-6 text-xl leading-relaxed max-w-3xl">
-
-It works on one laptop. Nobody else can understand it or run it, including you, a year from now.
-
-</div>
-
-<div v-click class="mt-8 text-lg opacity-80 max-w-3xl">
-
-Yet journals, funders and the NWO increasingly expect code to be shared alongside the paper, and shared code is only useful if people can run it.
-
-</div>
+1. Why document? <em>5–15</em>
+2. In the code: names, comments, docstrings <em>15–35</em>
+3. The README <em>35–55</em>
+4. Keep it with the code <em>55–60</em>
+5. Your own code <em>60–80</em>
 
 <!--
-Open demo/analysis_final_v3 in the editor: two scripts, no README, no data.
-Ask: who has a folder like this? Who could hand it to a colleague today?
-TODO: one real-world example (journal code policy / NWO open science requirement) with source.
+~30 s. The running order. Sections 2 and 3 each end with an AI assistant drafting, and the room checking.
 -->
 
 ---
 layout: default
 ---
 
-<div class="text-xs tracking-widest text-indigo-500 mb-2">1 · MOTIVATION · 10 MIN</div>
+# `analysis_final_v3`
+
+<div class="mt-6 text-2xl leading-relaxed max-w-3xl">
+
+It works on one laptop. Nobody else can understand it or run it, including you, a year from now.
+
+</div>
+
+<div v-click class="mt-8 text-lg max-w-3xl" style="color: var(--cc-muted)">
+
+Yet journals, funders and the NWO increasingly expect code to be shared alongside the paper, and shared code is only useful if people can run it.
+
+</div>
+
+<!--
+Hook, 5 min. Open demo/analysis_final_v3 in the editor: two scripts, no README, no data.
+Ask: who has a folder like this? Who could hand it to a colleague today?
+TODO: one real-world example (journal code policy / NWO open science requirement) with source.
+-->
+
+---
+layout: section
+color: blue
+number: "01"
+---
+
+# Why document?
+
+What documentation is for, and what kinds exist.
+
+---
+layout: default
+---
 
 # Why document your code?
 
-<div class="mt-6 text-lg max-w-3xl">
+<div class="mt-2 text-lg max-w-3xl">
 
 Is documentation important to you? What makes documentation useful? Shout it out first.
 
 </div>
 
-<div v-click class="grid grid-cols-2 gap-4 mt-6 text-base">
+<div v-click class="cc-points" style="--n:2">
 
-<div class="rounded-lg border p-4">You will use your code again, and forget the details.</div>
-<div class="rounded-lg border p-4">Others can hardly use your code without it.</div>
-<div class="rounded-lg border p-4">Others may want to contribute.</div>
-<div class="rounded-lg border p-4">It answers the FAQs so you don't have to.</div>
+<div class="cc-point"><span class="n">①</span><p class="lead">You will use your code again, and forget the details.</p></div>
+<div class="cc-point"><span class="n">②</span><p class="lead">Others can hardly use your code without it.</p></div>
+<div class="cc-point"><span class="n">③</span><p class="lead">Others may want to contribute.</p></div>
+<div class="cc-point"><span class="n">④</span><p class="lead">It answers the FAQs so you don't have to.</p></div>
 
 </div>
 
@@ -142,20 +154,18 @@ Their instructor guide adds: it helps collaboration and improves the design of y
 layout: default
 ---
 
-<div class="text-xs tracking-widest text-indigo-500 mb-2">1 · MOTIVATION</div>
-
 # Four kinds of documentation
 
-<div class="grid grid-cols-4 gap-4 mt-8 text-sm">
+<div class="cc-points" style="--n:4">
 
-<div class="rounded-lg border border-indigo-200 bg-indigo-50/40 p-4"><div class="font-semibold mb-1">Tutorials</div><span class="opacity-70">learning-oriented: get a newcomer started</span></div>
-<div class="rounded-lg border border-emerald-200 bg-emerald-50/40 p-4"><div class="font-semibold mb-1">How-to guides</div><span class="opacity-70">goal-oriented: solve one specific problem</span></div>
-<div class="rounded-lg border border-amber-200 bg-amber-50/40 p-4"><div class="font-semibold mb-1">Explanation</div><span class="opacity-70">understanding-oriented: explain a concept</span></div>
-<div class="rounded-lg border border-fuchsia-200 bg-fuchsia-50/40 p-4"><div class="font-semibold mb-1">Reference</div><span class="opacity-70">information-oriented: describe the machinery</span></div>
+<div class="cc-point"><span class="n">①</span><h3>Tutorials</h3><p>Learning-oriented: get a newcomer started.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>How-to guides</h3><p>Goal-oriented: solve one specific problem.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>Explanation</h3><p>Understanding-oriented: explain a concept.</p></div>
+<div class="cc-point"><span class="n">④</span><h3>Reference</h3><p>Information-oriented: describe the machinery.</p></div>
 
 </div>
 
-<div v-click class="mt-8 text-base opacity-80">
+<div v-click class="cc-foot text-base" style="font-size: 1rem; color: var(--cc-ink)">
 
 No one size fits all. For a research script, a README plus good in-code documentation is usually enough. That is today.
 
@@ -171,28 +181,29 @@ No one size fits all. For a research script, a README plus good in-code document
 layout: default
 ---
 
-<div class="text-xs tracking-widest text-emerald-600 mb-2">1 · MOTIVATION</div>
-
 # Three layers, three readers
 
-<div class="grid grid-cols-3 gap-6 mt-8">
+<div class="cc-points" style="--n:3">
 
-<div class="rounded-lg border border-emerald-200 bg-emerald-50/40 p-5">
-<div class="font-semibold text-lg mb-1">Comments</div>
-<div class="text-sm opacity-70">Why a line is the way it is.</div>
-<div class="text-xs mt-3 opacity-60">For the person changing it</div>
+<div class="cc-point">
+<span class="n">①</span>
+<h3>Comments</h3>
+<p class="lead">Why a line is the way it is.</p>
+<p class="mt-2">For the person changing it</p>
 </div>
 
-<div class="rounded-lg border border-emerald-200 bg-emerald-50/40 p-5">
-<div class="font-semibold text-lg mb-1">Docstrings</div>
-<div class="text-sm opacity-70">What each function does: what goes in, what comes out.</div>
-<div class="text-xs mt-3 opacity-60">For the person calling it</div>
+<div class="cc-point">
+<span class="n">②</span>
+<h3>Docstrings</h3>
+<p class="lead">What each function does: what goes in, what comes out.</p>
+<p class="mt-2">For the person calling it</p>
 </div>
 
-<div class="rounded-lg border border-indigo-200 bg-indigo-50/40 p-5">
-<div class="font-semibold text-lg mb-1">README</div>
-<div class="text-sm opacity-70">How to use the project.</div>
-<div class="text-xs mt-3 opacity-60">For the person running it</div>
+<div class="cc-point">
+<span class="n">③</span>
+<h3>README</h3>
+<p class="lead">How to use the project.</p>
+<p class="mt-2">For the person running it</p>
 </div>
 
 </div>
@@ -202,18 +213,26 @@ layout: default
 -->
 
 ---
-layout: default
+layout: section
+color: green
+number: "02"
 ---
 
-<div class="text-xs tracking-widest text-amber-600 mb-2">2 · IN-CODE DOCUMENTATION · 20 MIN</div>
+# In the code
+
+Names, comments and docstrings.
+
+---
+layout: default
+class: green
+---
 
 # Which comment is more useful?
 
-<div class="grid grid-cols-2 gap-6 mt-6 text-sm">
+<div class="cc-cols mt-6">
 
 <div>
-
-**Comment A**
+<div class="cc-label">Comment A</div>
 
 ```python
 # now we check if temperature is below -50
@@ -224,8 +243,7 @@ if temperature < -50:
 </div>
 
 <div>
-
-**Comment B**
+<div class="cc-label"><span v-mark.circle.red="1">Comment B</span></div>
 
 ```python
 # we regard temperatures below -50 degrees
@@ -238,7 +256,7 @@ if temperature < -50:
 
 </div>
 
-<div v-click class="mt-8 text-base opacity-80">
+<div v-click="1" class="mt-8">
 
 **B.** A describes what happens. B describes why the code is there: its purpose.
 
@@ -247,21 +265,33 @@ if temperature < -50:
 <Credit src="coderefinery" />
 
 <!--
-~3 min. CodeRefinery exercise In-code-1. Vote, then reveal.
+~3 min. CodeRefinery exercise In-code-1. Vote first, then click: the circle and the answer appear together.
 A can help someone who has never seen Python, but feels redundant to anyone who has.
 -->
 
 ---
-layout: default
+layout: statement
+color: mint
 ---
 
-<div class="text-xs tracking-widest text-amber-600 mb-2">2 · IN-CODE · IN OUR DEMO</div>
+# Comments say *why*. The code already says *what*.
+
+CodeRefinery’s key point for in-code documentation
+
+<!--
+~15 s. Let it land, then go to our own demo code.
+-->
+
+---
+layout: default
+class: green
+---
 
 # The same idea in `helpers.py`
 
-<div class="mt-6 max-w-3xl text-sm">
+<div class="mt-6 max-w-3xl">
 
-```python
+```python {3}
 def summarise(values):
     """Return n, mean and standard deviation of a list of numbers."""
     # stdev needs at least two values; report None rather than crash
@@ -271,7 +301,7 @@ def summarise(values):
 
 </div>
 
-<div class="mt-6 text-base opacity-80">
+<div class="mt-6 text-lg">
 
 The comment records a decision. Without it, someone might "fix" the <code>None</code>.
 
@@ -283,17 +313,15 @@ The comment records a decision. Without it, someone might "fix" the <code>None</
 
 ---
 layout: default
+class: green
 ---
-
-<div class="text-xs tracking-widest text-amber-600 mb-2">2 · IN-CODE DOCUMENTATION</div>
 
 # Sometimes version control is better than a comment
 
-<div class="grid grid-cols-2 gap-6 mt-6 text-sm">
+<div class="cc-cols mt-6">
 
 <div>
-
-**Keeping zombie code "just in case"**
+<div class="cc-label">Keeping zombie code "just in case"</div>
 
 ```python
 # do not run this code!
@@ -301,13 +329,12 @@ layout: default
 #     print("It is warm")
 ```
 
-<div class="mt-2 opacity-70">Remove it. Git keeps the old version.</div>
+<p class="mt-3" style="color: var(--cc-muted)">Remove it. Git keeps the old version.</p>
 
 </div>
 
 <div>
-
-**Emulating version control**
+<div class="cc-label">Emulating version control</div>
 
 ```python
 # John Doe: threshold changed from 0 to 15
@@ -316,7 +343,7 @@ if temperature > 15:
     print("It is warm")
 ```
 
-<div class="mt-2 opacity-70"><code>git log</code> already tells you who changed what, and when.</div>
+<p class="mt-3" style="color: var(--cc-muted)"><code>git log</code> already tells you who changed what, and when.</p>
 
 </div>
 
@@ -330,18 +357,16 @@ if temperature > 15:
 
 ---
 layout: default
+class: green
 ---
 
-<div class="text-xs tracking-widest text-emerald-600 mb-2">2 · IN-CODE · DOCSTRINGS</div>
+# From a comment to a docstring
 
-# A comment, or a docstring?
+<div class="grid grid-cols-[3fr_2fr] gap-10 mt-2">
 
-<div class="grid grid-cols-2 gap-6 mt-4 text-sm">
+<div class="cc-code-sm">
 
-<div>
-
-**Regular comment**
-
+````md magic-move
 ```python
 # This function converts a temperature
 # in Fahrenheit to Celsius.
@@ -350,13 +375,7 @@ def fahrenheit_to_celsius(temp_f: float) -> float:
     return temp_c
 ```
 
-</div>
-
-<div>
-
-**Docstring** (NumPy style)
-
-```python
+```python {*|3|5-8|10-13|*}
 def fahrenheit_to_celsius(temp_f: float) -> float:
     """
     Converts a temperature in Fahrenheit to Celsius.
@@ -374,6 +393,22 @@ def fahrenheit_to_celsius(temp_f: float) -> float:
     temp_c = (temp_f - 32.0) * (5.0/9.0)
     return temp_c
 ```
+````
+
+</div>
+
+<div class="text-base pt-2">
+
+A docstring says
+- **what** the function does
+- **what goes in**, with types
+- **what comes out**
+
+<div v-click class="mt-6 text-sm" style="color: var(--cc-muted)">
+
+<code>help(fahrenheit_to_celsius)</code> shows it, and tools build documentation pages from it.
+
+</div>
 
 </div>
 
@@ -382,22 +417,21 @@ def fahrenheit_to_celsius(temp_f: float) -> float:
 <Credit src="coderefinery" />
 
 <!--
-~3 min. Docstrings can do more than comments: help() shows them, and tools build documentation pages from them.
+~3 min. Click 1: the comment turns into a docstring (NumPy style). Next clicks highlight the summary line,
+the parameters and the return value. Then the help() line.
 -->
 
 ---
 layout: default
+class: green
 ---
-
-<div class="text-xs tracking-widest text-emerald-600 mb-2">2 · IN-CODE · DOCSTRINGS IN R</div>
 
 # The same in R, with roxygen2
 
-<div class="grid grid-cols-2 gap-6 mt-6 text-sm">
+<div class="cc-cols mt-6">
 
 <div>
-
-**Regular comment**
+<div class="cc-label">Regular comment</div>
 
 ```r
 # Convert Fahrenheit to Celsius
@@ -411,10 +445,9 @@ fahrenheit_to_celsius <- function(temp_f)
 </div>
 
 <div>
+<div class="cc-label">roxygen2</div>
 
-**roxygen2**
-
-```r
+```r {1-6}
 #' Convert Fahrenheit to Celsius
 #'
 #' @param temp_f A numeric vector of
@@ -441,15 +474,14 @@ The roxygen @param and @return lines are wrapped onto two lines to fit the slide
 
 ---
 layout: default
+class: green
 ---
-
-<div class="text-xs tracking-widest text-emerald-600 mb-2">2 · IN-CODE · DOCSTRINGS</div>
 
 # What a good docstring describes
 
-<div class="grid grid-cols-2 gap-8 mt-6 text-base">
+<div class="grid grid-cols-2 gap-10 mt-6 items-start">
 
-<div>
+<div class="text-lg">
 
 - what the function does
 - what goes in, with types
@@ -457,12 +489,9 @@ layout: default
 
 </div>
 
-<div v-click class="rounded-lg border border-emerald-200 bg-emerald-50/40 p-5">
-
-**Naming is documentation**
-
-Good names for functions and variables already document a lot. A simple function with clear names may not need a docstring.
-
+<div v-click class="cc-panel">
+<h3>Naming is documentation</h3>
+<p>Good names for functions and variables already document a lot. A simple function with clear names may not need a docstring.</p>
 </div>
 
 </div>
@@ -475,17 +504,15 @@ Good names for functions and variables already document a lot. A simple function
 
 ---
 layout: default
+class: green
 ---
-
-<div class="text-xs tracking-widest text-emerald-600 mb-2">2 · IN-CODE · LIVE</div>
 
 # The AI drafts docstrings, we check them
 
-<div class="grid grid-cols-2 gap-8 mt-6 text-base">
+<div class="grid grid-cols-2 gap-10 mt-6 items-start">
 
 <div>
-
-**Check every line against the code**
+<div class="cc-label">Check every line against the code</div>
 
 - do the types match what the code does?
 - are edge cases real (empty cells, one value)?
@@ -493,12 +520,9 @@ layout: default
 
 </div>
 
-<div class="rounded-lg border border-emerald-200 bg-emerald-50/40 p-5">
-
-**Live**
-
-The assistant adds docstrings to `helpers.py`. We read each one next to the function it describes.
-
+<div class="cc-panel">
+<h3>Live</h3>
+<p>The assistant adds docstrings to <code>helpers.py</code>. We read each one next to the function it describes.</p>
 </div>
 
 </div>
@@ -510,37 +534,146 @@ Prompt: demo/RUNSHEET.md, "Prompt: docstrings".
 
 ---
 layout: default
+class: green
 ---
-
-<div class="text-xs tracking-widest text-emerald-600 mb-2">2 · DOCSTRINGS · WHAT THE AI GOT WRONG</div>
 
 # Checked live: TODO
 
-<div class="mt-6 text-base opacity-80">
+<div class="mt-6 text-lg" style="color: var(--cc-muted)">
 
 TODO: fill in during or after the dry run — the list of errors the assistant actually made in the docstrings.
 
 </div>
 
 <!--
+What the AI got wrong in the docstrings.
 Keep this slide honest: only errors seen in the dry run. If it got nothing wrong, say so and show why checking still matters.
 -->
 
 ---
-layout: default
+layout: section
+color: teal
+number: "03"
 ---
 
-<div class="text-xs tracking-widest text-indigo-500 mb-2">3 · README · 20 MIN</div>
+# The README
+
+What goes in, and an AI draft we test.
+
+---
+layout: figure
+class: teal
+image: img/lego/42145-p001.jpg
+source: "LEGO® Technic 42145 building instructions, page 1 · © The LEGO Group · shown for teaching"
+---
+
+# Start with the box
+
+What it is, and an exact identifier: set 42145. Your README: what the code does, and which version.
+
+<!--
+~1 min. Who has built LEGO from a manual and got stuck? Almost nobody, and there is hardly a word in it.
+The cover shows the finished model and the set number: you know what you'll get and exactly which one it is.
+-->
+
+---
+layout: figure
+class: teal
+image: img/lego/42145-p011.jpg
+source: "LEGO® Technic 42145 building instructions, page 11 · © The LEGO Group · shown for teaching"
+---
+
+# Before you start: how to check
+
+The manual first shows how to read it, like matching a part's length 1:1. Your README: conventions, and how to check your setup works.
+
+<!--
+~30 s. In a README: a test command or a small example run, and what "it worked" looks like.
+-->
+
+---
+layout: figure
+class: teal
+image: img/lego/42145-p012.jpg
+source: "LEGO® Technic 42145 building instructions, page 12 · © The LEGO Group · shown for teaching"
+---
+
+# The build in stages
+
+Numbered bags, each ending in something you can check. Your README: the stages of your pipeline, and what each one produces.
+
+<!--
+~30 s. Bag 1 → a finished section you can look at before opening bag 2.
+-->
+
+---
+layout: figure
+class: teal
+image: img/lego/42145-p397.jpg
+source: "LEGO® Technic 42145 building instructions, page 397 · © The LEGO Group · shown for teaching"
+---
+
+# Everything you need, counted
+
+Every part, with its count and element number. Your README: requirements, with exact versions.
+
+<!--
+~30 s. "pandas" is not enough, just like "a grey beam" isn't: say which one (pandas 2.2, R 4.4).
+-->
+
+---
+layout: figure
+class: teal
+image: img/lego/42145-p027.jpg
+source: "LEGO® Technic 42145 building instructions, page 27 · © The LEGO Group · shown for teaching"
+---
+
+# One step at a time
+
+Only what changes, with the parts for this step and a 1:1 check. Your README: install and run, one exact command at a time.
+
+<!--
+~1 min. Step 16: the small box is a sub-assembly built first, the parts for the step are shown on top,
+and the 1:1 line lets you check a length. Nothing is left to guess.
+-->
+
+---
+layout: default
+class: teal
+---
+
+# A README can work the same way
+
+<div class="mt-6">
+
+| In the LEGO manual | In your README |
+|---|---|
+| The box: the model and the set number | <span v-click>What the code does, and which version</span> |
+| How to read and check the steps | <span v-click>Conventions, and how to check your setup works</span> |
+| Numbered bags, each ending in a sub-assembly | <span v-click>The stages, and what each one produces</span> |
+| The parts list, with element numbers | <span v-click>Requirements, with exact versions</span> |
+| One step at a time | <span v-click>Install and run, with exact commands</span> |
+
+</div>
+
+<!--
+~2 min. Let the room fill in the right column before each click.
+-->
+
+---
+layout: default
+class: teal
+---
 
 # The README is the first thing people see
 
-<div class="mt-6 text-lg max-w-3xl">
+<div class="mt-6 text-2xl leading-relaxed max-w-3xl">
 
 For many smaller or mid-size projects, a README is enough documentation. A basic one is not hard to write, and easy to grow.
 
 </div>
 
-<div v-click class="mt-8 text-base opacity-80 max-w-3xl">
+<div v-click class="mt-8 text-lg max-w-3xl" style="color: var(--cc-muted)">
 
 Think about the user, who can be a future you: what do they need to know to use the code?
 
@@ -554,33 +687,28 @@ Think about the user, who can be a future you: what do they need to know to use 
 
 ---
 layout: default
+class: teal
 ---
-
-<div class="text-xs tracking-widest text-indigo-500 mb-2">3 · README · CHECKLIST</div>
 
 # What goes in depends on who uses it
 
-<div class="grid grid-cols-2 gap-8 mt-6 text-sm">
+<div class="cc-points" style="--n:2">
 
-<div class="rounded-lg border border-indigo-200 bg-indigo-50/40 p-5">
-
-**You and a colleague**
-
-purpose · authors · licence · how to cite · a copy-paste example to get started · dependencies and versions · installation
-
+<div class="cc-point">
+<span class="n">①</span>
+<h3>You and a colleague</h3>
+<p class="lead">purpose · authors · licence · how to cite · a copy-paste example to get started · dependencies and versions · installation</p>
 </div>
 
-<div class="rounded-lg border p-5">
-
-**As more people use it, add**
-
-tutorials · reference documentation · where to ask questions · FAQ · contribution guide
-
+<div class="cc-point">
+<span class="n">②</span>
+<h3>As more people use it, add</h3>
+<p class="lead">tutorials · reference documentation · where to ask questions · FAQ · contribution guide</p>
 </div>
 
 </div>
 
-<div class="mt-6 text-sm opacity-80">
+<div class="cc-foot">
 
 For a research script, add what you see on the left plus the **input format**: columns and types, not the data.
 
@@ -594,17 +722,15 @@ For a research script, add what you see on the left plus the **input format**: c
 
 ---
 layout: default
+class: teal
 ---
-
-<div class="text-xs tracking-widest text-indigo-500 mb-2">3 · README · LIVE</div>
 
 # The AI drafts a README, we run every command
 
-<div class="grid grid-cols-2 gap-8 mt-6 text-base">
+<div class="grid grid-cols-2 gap-10 mt-6 items-start">
 
 <div>
-
-**Check it like a newcomer**
+<div class="cc-label">Check it like a newcomer</div>
 
 - does every command run as written?
 - are the versions real, or guessed?
@@ -612,12 +738,9 @@ layout: default
 
 </div>
 
-<div class="rounded-lg border border-indigo-200 bg-indigo-50/40 p-5">
-
-**Live**
-
-The assistant writes a first README for `analysis_final_v3` from the code. Then we try it.
-
+<div class="cc-panel">
+<h3>Live</h3>
+<p>The assistant writes a first README for <code>analysis_final_v3</code> from the code. Then we try it.</p>
 </div>
 
 </div>
@@ -630,31 +753,30 @@ the input format because the reader doesn't have your file. Don't create a data 
 
 ---
 layout: default
+class: teal
 ---
-
-<div class="text-xs tracking-widest text-indigo-500 mb-2">3 · README · WHAT THE AI GOT WRONG</div>
 
 # Checked live: TODO
 
-<div class="mt-6 text-base opacity-80">
+<div class="mt-6 text-lg" style="color: var(--cc-muted)">
 
 TODO: fill in during or after the dry run — the list of errors the assistant actually made.
 
 </div>
 
 <!--
+What the AI got wrong in the README.
 Keep this slide honest: only errors seen in the dry run. If it got nothing wrong, say so and show why checking still matters.
 -->
 
 ---
 layout: default
+class: teal
 ---
-
-<div class="text-xs tracking-widest text-emerald-600 mb-2">3 · WHAT BELONGS WHERE</div>
 
 # Where would you put it?
 
-<div class="mt-6 text-base">
+<div class="mt-6">
 
 | Information | Layer |
 |---|---|
@@ -672,21 +794,20 @@ Then open analysis.py: its "# usage: python analysis.py <file.csv> <column>" com
 
 ---
 layout: default
+class: plum
 ---
-
-<div class="text-xs tracking-widest text-fuchsia-500 mb-2">4 · KEEP IT WITH THE CODE · 5 MIN</div>
 
 # Documentation lives next to the code
 
-<div class="grid grid-cols-3 gap-6 mt-6 text-sm">
+<div class="cc-points" style="--n:3">
 
-<div class="rounded-lg border p-4"><div class="font-semibold mb-1">In-code</div><span class="opacity-70">For programmers, versioned with the code.</span></div>
-<div class="rounded-lg border p-4"><div class="font-semibold mb-1">README</div><span class="opacity-70">Markdown, versioned with the code. Often good enough.</span></div>
-<div class="rounded-lg border p-4"><div class="font-semibold mb-1">A docs site</div><span class="opacity-70">Sphinx or MkDocs, when a README is no longer enough.</span></div>
+<div class="cc-point"><span class="n">①</span><h3>In-code</h3><p>For programmers, versioned with the code.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>README</h3><p>Markdown, versioned with the code. Often good enough.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>A docs site</h3><p>Sphinx or MkDocs, when a README is no longer enough.</p></div>
 
 </div>
 
-<div class="mt-8 text-base opacity-80">
+<div class="cc-foot" style="font-size: 1rem; color: var(--cc-ink)">
 
 If the documentation sits in the same folder as the code, it changes with the code.
 
@@ -695,38 +816,27 @@ If the documentation sits in the same folder as the code, it changes with the co
 <Credit src="coderefinery" />
 
 <!--
+Keep it with the code, 5 min in total with the next slide.
 ~2 min. The CodeRefinery instructor guide calls "track documentation with the source code" the most important
 take-home message, and connects it to reproducibility.
 -->
 
 ---
 layout: default
+class: plum
 ---
-
-<div class="text-xs tracking-widest text-fuchsia-500 mb-2">NEXT STEP</div>
 
 # Documented code is ready to share
 
-<div class="grid grid-cols-3 gap-6 mt-8 text-sm">
+<div class="cc-points" style="--n:3">
 
-<div class="rounded-lg border p-4">
-<div class="font-semibold mb-1"><code>LICENSE</code></div>
-<span class="opacity-70">No licence means nobody may reuse the code, even if it is public.</span>
-</div>
-
-<div class="rounded-lg border p-4">
-<div class="font-semibold mb-1"><code>CITATION.cff</code></div>
-<span class="opacity-70">Tells people how to credit you.</span>
-</div>
-
-<div class="rounded-lg border p-4">
-<div class="font-semibold mb-1">DOI</div>
-<span class="opacity-70">GitHub release, archived by Zenodo.</span>
-</div>
+<div class="cc-point"><span class="n">①</span><h3>LICENSE</h3><p>No licence means nobody may reuse the code, even if it is public.</p></div>
+<div class="cc-point"><span class="n">②</span><h3>CITATION.cff</h3><p>Tells people how to credit you.</p></div>
+<div class="cc-point"><span class="n">③</span><h3>DOI</h3><p>GitHub release, archived by Zenodo.</p></div>
 
 </div>
 
-<div class="mt-10 text-sm opacity-70 border-l-4 border-amber-400 pl-4 py-1">
+<div class="cc-foot">
 Every step is on the checklist handout.
 </div>
 
@@ -736,34 +846,39 @@ TODO: LUMC rule on licences / publishing code (from Anna). Don't tell the room t
 -->
 
 ---
-layout: default
+layout: section
+color: plum
+number: "05"
 ---
 
-<div class="text-xs tracking-widest text-emerald-600 mb-2">YOUR TURN · 20 MIN</div>
+# Your own code
+
+With the checklist handout.
+
+---
+layout: default
+class: plum
+---
 
 # Now your own code
 
-<div class="grid grid-cols-2 gap-8 mt-6 text-base">
+<div class="cc-points" style="--n:2">
 
-<div class="rounded-lg border border-indigo-200 bg-indigo-50/40 p-5">
-
-**Draft or improve your README**
-
-Use the checklist. Let the AI draft it if you like, then check every line.
-
+<div class="cc-point">
+<span class="n">①</span>
+<h3>Draft or improve your README</h3>
+<p class="lead">Use the checklist. Let the AI draft it if you like, then check every line.</p>
 </div>
 
-<div class="rounded-lg border p-5">
-
-**Or: learn from a README you use**
-
-What helped you? What did you look for and not find?
-
+<div class="cc-point">
+<span class="n">②</span>
+<h3>Or: learn from a README you use</h3>
+<p class="lead">What helped you? What did you look for and not find?</p>
 </div>
 
 </div>
 
-<div class="mt-6 text-sm opacity-80">
+<div class="cc-foot">
 
 Then: docstrings for your main functions, and one "why" comment. Code only, no data, no secrets.
 
@@ -780,76 +895,62 @@ Walk the room. Ask neighbours to read each other's README: can they tell how to 
 layout: default
 ---
 
-<div class="text-xs tracking-widest text-indigo-500 mb-2">SUMMARY</div>
-
 # There is no one right way: it is a balance
 
-<div class="grid grid-cols-2 gap-6 mt-6 text-sm">
+<div class="cc-points" style="--n:2">
 
-<div class="rounded-lg border p-4">For smaller projects, a README can be absolutely enough.</div>
-<div class="rounded-lg border p-4">Comments say why. Docstrings say what goes in and out.</div>
-<div class="rounded-lg border p-4">Make documentation part of reviewing code.</div>
-<div class="rounded-lg border p-4">An AI can draft it. You are responsible for checking it.</div>
+<div class="cc-point"><span class="n">①</span><p class="lead">For smaller projects, a README can be absolutely enough.</p></div>
+<div class="cc-point"><span class="n">②</span><p class="lead">Comments say why. Docstrings say what goes in and out.</p></div>
+<div class="cc-point"><span class="n">③</span><p class="lead">Make documentation part of reviewing code.</p></div>
+<div class="cc-point"><span class="n">④</span><p class="lead">An AI can draft it. You are responsible for checking it.</p></div>
 
 </div>
 
 <Credit src="coderefinery" />
 
 <!--
-The last box is ours; the rest follows the CodeRefinery summary and key points.
+Summary. The last point is ours; the rest follows the CodeRefinery summary and key points.
 -->
 
 ---
 layout: default
 ---
 
-<div class="text-xs tracking-widest text-indigo-500 mb-2">SOURCES & FURTHER READING</div>
-
 # To keep going
 
-<div class="mt-3 text-sm">
+<div class="mt-3">
 
 | Resource | For |
 |---|---|
-| **CodeRefinery** · coderefinery.github.io/documentation | the lesson this session is built on |
-| **eScience Center** · Good practices lesson (Carpentries Incubator) | the same topics, with MkDocs |
-| **Better Research Software** · Carpentries Incubator | readability and documentation |
-| **PEP 257** · **numpydoc** · **roxygen2** | docstring conventions |
-| **diataxis.fr** · **makeareadme.com** | kinds of documentation, README guide |
+| **CodeRefinery** · [coderefinery.github.io/documentation](https://coderefinery.github.io/documentation/) | the lesson this session is built on |
+| **eScience Center** · [Good practices lesson](https://carpentries-incubator.github.io/good-practices-lesson/) | the same topics, with MkDocs |
+| **Better Research Software** · [Carpentries Incubator](https://carpentries-incubator.github.io/better-research-software/) | readability and documentation |
+| [PEP 257](https://peps.python.org/pep-0257/) · [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) · [roxygen2](https://roxygen2.r-lib.org/) | docstring conventions |
+| [diataxis.fr](https://diataxis.fr/) · [makeareadme.com](https://www.makeareadme.com/) | kinds of documentation, README guide |
 | TODO: LUMC guidance on publishing code | the rules here |
 
 </div>
 
 <!--
+Sources and further reading.
 CodeRefinery: CC BY 4.0, cite doi.org/10.5281/zenodo.8280234. This deck adapts and rearranges their lesson; CodeRefinery does not endorse it.
 The eScience Center lesson is itself based on CodeRefinery's materials.
+Visual style inspired by "Casual yet professional" by Noah Levin (Figma Community, CC BY 4.0).
 -->
 
 ---
-layout: center
-class: text-center
+layout: cover
 ---
 
-<div class="absolute inset-0 -z-10" style="background:#FFFDF9"></div>
+# Your code can be understood and run
 
-<div class="text-xs tracking-[0.3em] opacity-60 mb-4">TODAY'S OPEN STEP</div>
+README.md · docstrings · “why” comments
 
-<h1 class="!text-5xl font-serif font-bold mb-8" style="color:#003C7D">Your code can be understood and run</h1>
-
-<div class="flex justify-center gap-4 text-lg font-mono">
-<span class="rounded border px-3 py-1">README.md ✓</span>
-<span class="rounded border px-3 py-1">docstrings ✓</span>
-<span class="rounded border px-3 py-1">"why" comments ✓</span>
-</div>
-
-<div class="mt-10 text-base opacity-80">
-Next: show and tell, December · TODO date
-</div>
-
-<div class="mt-8 text-xs opacity-60">
+<div class="meta">
+<strong>Next:</strong> show and tell, December · TODO date<br/>
 The Coding Café is part of the LUMC-DCC project on research software training, funded by NWO (500.030.2403).
 </div>
 
 <!--
-Leave this up while people pack. Ask who wrote a README today; note numbers for the NWO report.
+Today's open step. Leave this up while people pack. Ask who wrote a README today; note numbers for the NWO report.
 -->
