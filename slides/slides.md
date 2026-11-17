@@ -985,7 +985,6 @@ layout: cover
 README.md · docstrings · “why” comments
 
 <div class="meta">
-<strong>Next:</strong> show and tell, December · TODO date<br/>
 The Coding Café is part of the LUMC-DCC project on research software training, funded by NWO (500.030.2403).
 </div>
 
