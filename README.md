@@ -12,6 +12,7 @@ The Coding Café is part of the LUMC-DCC project on research software training, 
 | `slides/` | The slide deck (Slidev). Entry: `slides/slides.md` |
 | `demo/analysis_final_v3/` | The demo code: two Python scripts with no README. Code only, no data. |
 | `demo/RUNSHEET.md` | Demo steps and the prompts used to let an AI assistant draft documentation |
+| `handout/` | The one-page "Is your code shareable?" checklist handed out at the session (PDF, CC BY 4.0) |
 
 ## Running order (80 min)
 

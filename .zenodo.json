@@ -1,7 +1,7 @@
 {
   "title": "Coding Café: Document your code so others can use it",
   "upload_type": "presentation",
-  "description": "<p>Slides and demo code for the LUMC Coding Café of 17 November 2026 on documenting research code (README, docstrings and comments) so that a colleague, or you a year from now, can understand and run it. Built on the CodeRefinery lesson \"How to document your research software\" (CC BY 4.0), with the Coding Café's own AI-drafting demos.</p><p>The slide design is inspired by \"Casual yet professional\" by Noah Levin (Figma Community, CC BY 4.0, https://www.figma.com/community/file/1387156853970267522).</p><p>Slides and text are licensed under CC BY 4.0; code (demo, layouts, styles, workflow) under Apache-2.0. Third-party material keeps its own licence.</p>",
+  "description": "<p>Slides and demo code for the LUMC Coding Café of 17 November 2026 on documenting research code (README, docstrings and comments) so that a colleague, or you a year from now, can understand and run it. Built on the CodeRefinery lesson \"How to document your research software\" (CodeRefinery, Bast et al., version 2026-08-03, doi:10.5281/zenodo.21777441, CC BY 4.0), rearranged and shortened, with the Coding Café's own AI-drafting demos. The record also includes the one-page \"Is your code shareable?\" checklist handed out at the session.</p><p>The slide design is inspired by \"Casual yet professional\" by Noah Levin (Figma Community, CC BY 4.0, https://www.figma.com/community/file/1387156853970267522).</p><p>Slides and text are licensed under CC BY 4.0; code (demo, layouts, styles, workflow) under Apache-2.0. Third-party material keeps its own licence.</p>",
   "creators": [
     {
       "name": "Balaban, Özgün",
@@ -25,13 +25,8 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.8280234",
-      "relation": "isDerivedFrom",
-      "scheme": "doi"
-    },
-    {
       "identifier": "10.5281/zenodo.21777441",
-      "relation": "cites",
+      "relation": "isDerivedFrom",
       "scheme": "doi"
     },
     {
@@ -39,6 +34,9 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
+  ],
+  "references": [
+    "CodeRefinery, Bast, R., Darst, R., Lindi, B., Negru, S., Orozco, L., Rantaharju, J., Rasel, A. A., Razick, S., van der Burg, S., van Vliet, M., Wikfeldt, K. T., Wittke, S., Mesiti, M., & Robertson, F. (2026). How to document your research software - CodeRefinery lesson (2026-08-03). Zenodo. https://doi.org/10.5281/zenodo.21777441"
   ],
   "notes": "This publication is part of the project ‘LUMC-DCC: Expanding capacity for Research Software Training and Community building to improve the interoperability of research data’ with file number 500.030.2403 of the research programme ‘Versterken lokale en thematische DCC’s’ which is (partly) financed by the Dutch Research Council (NWO) under the grant https://doi.org/10.61686/KEASL30181."
 }

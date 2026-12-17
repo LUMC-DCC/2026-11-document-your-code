@@ -6,7 +6,8 @@ abstract: >-
   documenting research code (README, docstrings and comments) so that a
   colleague, or you a year from now, can understand and run it. Built on the
   CodeRefinery lesson "How to document your research software" (CC BY 4.0),
-  with the Coding Café's own AI-drafting demos.
+  with the Coding Café's own AI-drafting demos and the one-page "Is your code
+  shareable?" checklist.
 type: software
 authors:
   - family-names: Balaban
@@ -27,9 +28,41 @@ keywords:
   - LUMC-DCC
 references:
   - type: generic
-    title: "How to document your research software"
+    title: "How to document your research software - CodeRefinery lesson"
     authors:
       - name: CodeRefinery
-    doi: 10.5281/zenodo.8280234
+      - family-names: Bast
+        given-names: Radovan
+      - family-names: Darst
+        given-names: Richard
+      - family-names: Lindi
+        given-names: Bjørn
+      - family-names: Negru
+        given-names: Stefan
+      - family-names: Orozco
+        given-names: Luisa
+      - family-names: Rantaharju
+        given-names: Jarno
+      - family-names: Rasel
+        given-names: Annajiat Alim
+      - family-names: Razick
+        given-names: Sabry
+      - family-names: van der Burg
+        given-names: Sven
+      - family-names: van Vliet
+        given-names: Marijn
+      - family-names: Wikfeldt
+        given-names: Kjartan Thor
+      - family-names: Wittke
+        given-names: Samantha
+      - family-names: Mesiti
+        given-names: Michele
+      - family-names: Robertson
+        given-names: Frankie
+    version: "2026-08-03"
+    date-released: 2026-08-03
+    doi: 10.5281/zenodo.21777441
+    publisher:
+      name: Zenodo
     url: "https://coderefinery.github.io/documentation/"
     license: CC-BY-4.0
