@@ -1,7 +1,7 @@
 {
   "title": "Coding Café: Document your code so others can use it",
   "upload_type": "presentation",
-  "description": "<p>Slides and demo code for the LUMC Coding Café of 17 November 2026 on documenting research code (README, docstrings and comments) so that a colleague, or you a year from now, can understand and run it. Built on the CodeRefinery lesson \"How to document your research software\" (CC BY 4.0), with the Coding Café's own AI-drafting demos.</p><p>Slides and text are licensed under CC BY 4.0; code (demo, layouts, styles, workflow) under Apache-2.0. Third-party material keeps its own licence.</p>",
+  "description": "<p>Slides and demo code for the LUMC Coding Café of 17 November 2026 on documenting research code (README, docstrings and comments) so that a colleague, or you a year from now, can understand and run it. Built on the CodeRefinery lesson \"How to document your research software\" (CC BY 4.0), with the Coding Café's own AI-drafting demos.</p><p>The slide design is inspired by \"Casual yet professional\" by Noah Levin (Figma Community, CC BY 4.0, https://www.figma.com/community/file/1387156853970267522).</p><p>Slides and text are licensed under CC BY 4.0; code (demo, layouts, styles, workflow) under Apache-2.0. Third-party material keeps its own licence.</p>",
   "creators": [
     {
       "name": "Balaban, Özgün",
